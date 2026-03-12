@@ -1,6 +1,6 @@
 ---
 name: demand-refiner
-description: Refine vague, incomplete project ideas into comprehensive requirement documents through multi-round guided conversations. Use when the user asks to "细化需求", "帮我梳理需求", "我有个想法", "我想做一个...", describes a vague project idea, mentions "requirement analysis", "需求分析", or needs help turning an idea into a structured requirement document. Applicable to any type of project including software, business, and general projects.
+description: Refine vague ideas, feature requests, and early project concepts into clear requirement outputs through guided clarification, scope definition, and structured drafting. Use when the user asks to "细化需求", "梳理需求", "做需求分析", "写需求文档", "写 PRD", "整理产品方案", "拆解功能点", "定义 MVP", "补充边界条件", "明确用户场景", "把这个想法整理成文档", "我有个想法", "我想做一个...", or provides scattered goals, notes, or rough ideas that need to become a structured requirement document, feature list, scope summary, or project brief. Applicable to software, product, business, operations, and general project planning tasks.
 ---
 
 # Demand Refiner
