@@ -32,10 +32,12 @@ Before concluding, verify these dimensions are adequately covered:
 - Constraints and assumptions
 - Dependencies
 
-**Dual confirmation**: Present a complete requirement summary. Proceed to document generation only after user confirms no further additions or modifications.
+**Dual confirmation**: Present a complete requirement summary. Proceed to drafting only after user confirms no further additions or modifications.
 
 ### Phase 3: Document Generation
 
-Generate a Markdown file (.md) saved to the project directory. Adapt structure flexibly based on actual content.
+Draft the requirement document in the conversation first using Markdown. Save it to a project file only when the user explicitly asks to save or export it.
+
+Before writing any file, confirm the target path or filename if the user has not already provided one. If the user only wants to review or refine the content, keep the output in chat and continue iterating there.
 
 For the document template and section guidelines, see **[references/document-template.md](references/document-template.md)**.
